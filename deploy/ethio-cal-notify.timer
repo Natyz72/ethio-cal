@@ -1,0 +1,10 @@
+[Unit]
+Description=Daily timer for Ethiopian Calendar notifications
+
+[Timer]
+OnCalendar=*-*-* 08:00:00
+Persistent=true
+Unit=ethio-cal-notify.service
+
+[Install]
+WantedBy=timers.target

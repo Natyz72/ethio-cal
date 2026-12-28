@@ -1,0 +1,10 @@
+// Copy into your Waybar config (or adapt the exec/JSON fields for a Quickshell custom module).
+{
+  "custom/ethio-cal": {
+    "exec": "ethio-cal --bar",
+    "return-type": "json",
+    "interval": 60,
+    "tooltip": true,
+    "on-click": "foot --app-id=org.omarchy.ethio-cal -e ethio-cal"
+  }
+}

@@ -1,0 +1,27 @@
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[project]
+name = "ethio-cal"
+version = "0.1.0"
+description = "Native-feeling Ethiopian Calendar TUI, bar widget, and Omarchy OS integration"
+requires-python = ">=3.12"
+dependencies = [
+    "kenat>=1.0",
+    "textual>=1.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+]
+
+[project.scripts]
+ethio-cal = "ethio_cal.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/ethio_cal"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,8 @@
+[Unit]
+Description=Send Ethiopian Calendar holiday and event notifications
+After=graphical-session.target
+
+[Service]
+Type=oneshot
+ExecStart=%h/.local/bin/ethio-cal --notify --days-ahead 3
+Environment=PYTHONUNBUFFERED=1

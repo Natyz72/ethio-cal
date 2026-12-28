@@ -1,0 +1,186 @@
+/* ANSI-only Textual stylesheet for ethio-cal.
+ * Zero hardcoded hex colors so Omarchy's 24+ themes and transparency apply live.
+ */
+
+Screen {
+    background: transparent;
+    color: ansi_default;
+    layout: vertical;
+}
+
+#header-bar {
+    height: auto;
+    min-height: 3;
+    padding: 0 1;
+    background: transparent;
+    border-bottom: solid ansi_bright_black;
+    layout: horizontal;
+}
+
+#header-dates {
+    width: 1fr;
+    height: auto;
+}
+
+#header-clock {
+    width: auto;
+    min-width: 22;
+    height: auto;
+    text-align: right;
+    color: ansi_cyan;
+}
+
+#main-area {
+    layout: horizontal;
+    height: 1fr;
+    width: 100%;
+    background: transparent;
+}
+
+#calendar-pane {
+    width: 1fr;
+    height: 100%;
+    padding: 0 1;
+    background: transparent;
+    border-right: solid ansi_bright_black;
+    layout: vertical;
+    overflow-y: auto;
+}
+
+#month-bar {
+    height: auto;
+    padding: 0 0 1 0;
+    color: ansi_default;
+}
+
+#calendar-grid {
+    width: 100%;
+    height: auto;
+    background: transparent;
+}
+
+#grid-legend {
+    height: auto;
+    padding-top: 1;
+    color: ansi_bright_black;
+}
+
+#side-panel {
+    width: 34;
+    min-width: 28;
+    height: 100%;
+    padding: 0 1;
+    background: transparent;
+    overflow-y: auto;
+}
+
+#side-selected-date {
+    padding-bottom: 1;
+    border-bottom: solid ansi_bright_black;
+}
+
+#side-holidays {
+    padding-top: 1;
+}
+
+#side-fastings {
+    padding-top: 1;
+}
+
+#side-events {
+    padding-top: 1;
+}
+
+#side-bahire-hasab {
+    padding-top: 1;
+    margin-top: 1;
+    border-top: solid ansi_bright_black;
+    color: ansi_bright_black;
+}
+
+#footer-bar {
+    height: 1;
+    padding: 0 1;
+    background: transparent;
+    border-top: solid ansi_bright_black;
+    color: ansi_bright_black;
+}
+
+/* Modal screens */
+ModalScreen {
+    align: center middle;
+    background: ansi_black 60%;
+}
+
+.modal-dialog {
+    width: 56;
+    max-width: 92%;
+    height: auto;
+    padding: 1 2;
+    background: ansi_default;
+    border: round ansi_cyan;
+}
+
+.modal-title {
+    text-style: bold;
+    color: ansi_cyan;
+    padding-bottom: 1;
+}
+
+.modal-subtitle {
+    color: ansi_bright_black;
+    padding-bottom: 1;
+}
+
+.field-label {
+    padding-top: 1;
+    color: ansi_default;
+}
+
+.modal-error {
+    color: ansi_red;
+    height: auto;
+    padding-top: 1;
+}
+
+.modal-preview {
+    color: ansi_green;
+    height: auto;
+    padding-top: 1;
+}
+
+.modal-buttons {
+    layout: horizontal;
+    height: auto;
+    align-horizontal: right;
+    padding-top: 1;
+}
+
+.modal-buttons Button {
+    margin-left: 1;
+}
+
+#mode-row {
+    layout: horizontal;
+    height: auto;
+    padding-bottom: 1;
+}
+
+#mode-row Button {
+    margin-right: 1;
+}
+
+Input {
+    background: ansi_default;
+    color: ansi_default;
+    border: solid ansi_bright_black;
+}
+
+Input:focus {
+    border: solid ansi_cyan;
+}
+
+Checkbox {
+    background: transparent;
+    margin-top: 1;
+}
